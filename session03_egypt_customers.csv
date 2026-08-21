@@ -1,0 +1,249 @@
+customer_id,signup_date,city,plan_type,age,monthly_spend,is_active,tenure_months
+1149,2023-07-19,aswan ,Basic,62.0,8.03,0,3
+1220,2024-04-14,cairo,Standard,19.0,32.58,Yes,10
+1095,25-Dec-2022,alexandria,Basic,21.0,29.25,0,40
+1085,2022-11-17,Giza,Premium,51.0,39.19,No,15
+1004,2022-01-12, CAIRO ,Standard,28.0,19.63,No,44
+1122,04/07/2023, CAIRO ,Basic,64.0,22.58,1,13
+1098,01/05/2023,Aswan,Standard,54.0,29.49,1,2
+1236,2024-06-14,tanta,Basic,47.0,35.37,1,3
+1139,11-Jun-2023, Giza,Basic,19.0,21.57,Yes,46
+1123,11-Apr-2023,Mansoura,Basic,63.0,34.85,False,16
+1213,2024-03-19,Giza,Standard,36.0,39.55,False,31
+1154,08/07/2023,Alex,Standard,31.0,36.19,Yes,7
+1140,2023-06-14,Cairo,Standard,38.0,40.37,1,6
+1087,24-Nov-2022,tanta,Premium,29.0,40.04,True,14
+1081,2022-11-01,aswan ,Premium,51.0,38.27,True,44
+1053,2022-07-18,tanta,Premium,29.0,37.06,1,10
+1023,25-Mar-2022,Cairo ,Basic,43.0,40.36,0,28
+1167,25-Sep-2023,ALEXANDRIA,Basic,58.0,,1,22
+1102,01/20/2023, Giza,Premium,50.0,46.42,False,39
+1230,05/22/2024,Aswan,Standard,18.0,29.23,1,23
+1166,09/21/2023,mansoura,Premium,57.0,23.95,Yes,42
+1217,2024-04-03,Tanta,Premium,32.0,20.07,Yes,18
+1134,05/22/2023,giza ,Basic,36.0,23.93,1,11
+1075,10-Oct-2022,Tanta,Basic,21.0,14.53,True,11
+1206,02/21/2024,Alexandria,Standard,22.0,46.95,1,13
+1051,10-Jul-2022,Tanta,Premium,30.0,43.39,True,9
+1089,2022-12-02,Tanta,Standard,49.0,33.0,1,24
+1012,2022-02-11,ALEXANDRIA,Premium,37.0,50.29,True,38
+1163,10-Sep-2023,Aswan,Standard,30.0,59.59,Yes,45
+1003,08-Jan-2022, Giza,Basic,57.0,15.18,True,42
+1025,2022-04-02,tanta,Premium,45.0,,Yes,8
+1058,08/06/2022,mansoura,Premium,41.0,36.97,Yes,17
+1115,11-Mar-2023,Mansoura,Standard,39.0,23.29,Yes,3
+1099,09-Jan-2023,Giza,Basic,37.0,29.9,True,16
+1067,09-Sep-2022, CAIRO ,Basic,,37.13,No,19
+1135,26-May-2023,mansoura,Basic,33.0,52.53,False,30
+1083,09-Nov-2022, Giza,Basic,37.0,19.2,0,16
+1008,2022-01-27,tanta,Standard,154.0,37.9,1,4
+1061,2022-08-17, Giza,Standard,20.0,32.91,Yes,33
+1157,2023-08-18,cairo,Premium,64.0,41.2,Yes,9
+1195,10-Jan-2024,Aswan,Basic,32.0,37.99,True,14
+1133,2023-05-19,aswan ,Basic,57.0,,Yes,20
+1009,2022-01-31,Mansoura,Basic,61.0,13.7,True,45
+1079,25-Oct-2022, CAIRO ,Basic,38.0,5.0,Yes,27
+1028,2022-04-13,Giza,Basic,32.0,27.63,Yes,26
+1188,2023-12-14,Aswan,Premium,54.0,35.72,1,3
+1063,25-Aug-2022,aswan ,Standard,58.0,21.76,False,43
+1225,2024-05-03,Mansoura,Standard,37.0,38.74,True,37
+1066,09/05/2022,mansoura,Standard,20.0,24.57,True,20
+1174,10/22/2023,ASWAN,Premium,53.0,39.09,True,14
+1240,2024-06-30,Mansoura,Standard,47.0,,True,28
+1110,02/20/2023, Giza,Basic,18.0,48.36,0,39
+1047,25-Jun-2022,aswan ,Basic,57.0,21.64,1,16
+1121,2023-04-03, CAIRO ,Premium,,43.42,No,28
+1005,2022-01-16,Alexandria,Standard,62.0,29.92,1,14
+1207,25-Feb-2024,Alexandria,Premium,19.0,,True,7
+1078,10/21/2022,giza ,Standard,18.0,28.73,True,7
+1071,24-Sep-2022,Aswan,Standard,40.0,34.79,1,34
+1032,2022-04-29, Giza,Basic,43.0,38.23,1,33
+1198,01/21/2024,tanta,Standard,57.0,22.01,True,36
+1082,11/05/2022,giza ,Standard,58.0,26.43,Yes,5
+1195,10-Jan-2024,Aswan,Basic,32.0,37.99,True,14
+1014,02/19/2022, Giza,Basic,40.0,27.36,1,13
+1130,05/07/2023,Alex,Premium,24.0,33.85,Yes,22
+1010,02/04/2022,aswan ,Standard,19.0,41.18,Yes,7
+1019,10-Mar-2022,ASWAN,Basic,34.0,41.46,Yes,22
+1091,10-Dec-2022,Aswan,Standard,41.0,42.5,Yes,11
+1126,04/22/2023,alexandria,Standard,57.0,16.24,True,24
+1234,06/07/2024, CAIRO ,Basic,51.0,12.66,False,44
+1201,2024-02-02,ASWAN,Premium,45.0,20.0,True,17
+1015,23-Feb-2022,mansoura,Basic,24.0,41.49,True,23
+1041,2022-06-02,aswan ,Basic,55.0,65.59,0,5
+1046,06/21/2022, Giza,Standard,61.0,32.72,Yes,46
+1218,04/07/2024,Giza,Standard,27.0,31.17,1,1
+1033,2022-05-02,Giza,Basic,27.0,27.56,False,38
+1146,07/07/2023,Tanta,Premium,26.0,44.33,0,9
+1116,2023-03-15, Giza,Standard,25.0,24.07,1,5
+1231,26-May-2024,Tanta,Standard,37.0,52.25,False,40
+1029,2022-04-17,Mansoura,Basic,29.0,52.41,1,12
+1064,2022-08-29,Cairo ,Standard,57.0,42.05,Yes,39
+1151,26-Jul-2023, Giza,Standard,,49.25,No,33
+1141,2023-06-18,alexandria,Standard,40.0,35.7,True,36
+1016,2022-02-27,Giza,Standard,28.0,-20.0,Yes,42
+1042,06/06/2022,Cairo ,Basic,52.0,30.14,False,5
+1059,10-Aug-2022,Cairo,Standard,19.0,30.31,1,16
+1096,2022-12-29,tanta,Standard,64.0,44.49,True,37
+1211,11-Mar-2024,ASWAN,Basic,47.0,22.0,No,22
+1037,2022-05-18,Giza,Basic,42.0,51.35,Yes,2
+1100,2023-01-13, Giza,Premium,32.0,38.77,Yes,31
+1129,2023-05-03,Tanta,Basic,48.0,22.73,True,34
+1223,26-Apr-2024,mansoura,Premium,50.0,28.95,Yes,37
+1052,2022-07-14,Tanta,Basic,55.0,59.63,Yes,20
+1208,2024-02-29, CAIRO ,Standard,36.0,47.31,Yes,25
+1109,2023-02-16,Cairo,Standard,,32.59,No,13
+1171,10-Oct-2023,Mansoura,Standard,37.0,42.62,True,23
+1097,2023-01-01,mansoura,Basic,39.0,52.98,Yes,5
+1086,11/20/2022,Cairo,Standard,25.0,63.59,1,26
+1169,2023-10-03,Aswan,Basic,,40.31,Yes,30
+1224,2024-04-30,ALEXANDRIA,Basic,39.0,27.46,1,31
+1112,2023-02-28,Tanta,Basic,27.0,22.63,Yes,26
+1092,2022-12-13, Giza,Basic,35.0,50.02,1,1
+1148,2023-07-15,mansoura,Premium,,15.56,Yes,39
+1180,2023-11-14, CAIRO ,Premium,43.0,55.75,True,26
+1203,09-Feb-2024,giza ,Standard,57.0,39.7,0,8
+1170,10/07/2023,ALEXANDRIA,Premium,48.0,50.0,1,11
+1038,05/22/2022,Tanta,Standard,34.0,22.51,1,47
+1161,2023-09-02,Alexandria,Basic,18.0,31.41,1,9
+1096,2022-12-29,tanta,Standard,64.0,44.49,True,37
+1183,25-Nov-2023, CAIRO ,Basic,61.0,51.21,True,18
+1127,26-Apr-2023,alexandria,Standard,55.0,43.23,No,26
+1106,02/05/2023,Alex,Standard,36.0,7.16,Yes,7
+1155,11-Aug-2023,Alexandria,Basic,27.0,46.17,0,47
+1185,2023-12-03,Cairo ,Standard,33.0,37.43,0,22
+1050,07/06/2022,Mansoura,Basic,42.0,17.07,0,22
+1028,2022-04-13,Giza,Basic,32.0,27.63,Yes,26
+1006,01/20/2022,MANSOURA,Premium,45.0,28.75,True,47
+1018,03/06/2022,Aswan,Basic,44.0,14.77,True,32
+1172,2023-10-14,mansoura,Standard,49.0,43.88,Yes,31
+1103,24-Jan-2023,Giza,Premium,24.0,7.98,Yes,17
+1158,08/22/2023,Alex,Basic,45.0,30.54,1,22
+1114,03/07/2023,tanta,Standard,42.0,47.59,False,39
+1117,2023-03-19,Cairo ,Standard,51.0,41.7,True,20
+1215,26-Mar-2024, CAIRO ,Basic,18.0,,0,40
+1107,09-Feb-2023,Tanta,Premium,61.0,23.44,1,4
+1165,2023-09-18, CAIRO ,Premium,57.0,48.63,True,45
+1209,2024-03-03,Aswan,Basic,,35.47,1,8
+1105,2023-02-01,ALEXANDRIA,Standard,53.0,25.61,True,2
+1222,04/22/2024,cairo,Basic,61.0,38.03,True,43
+1159,26-Aug-2023,tanta,Standard,51.0,24.28,True,44
+1065,2022-09-01,mansoura,Premium,56.0,38.83,0,45
+1027,10-Apr-2022,giza ,Basic,46.0,37.9,True,24
+1232,2024-05-30,Tanta,Standard,31.0,21.06,No,23
+1181,2023-11-18,ASWAN,Standard,59.0,51.31,Yes,19
+1233,2024-06-03,Cairo ,Basic,26.0,9.6,1,40
+1118,03/22/2023, Giza,Standard,25.0,32.34,No,19
+1142,06/22/2023,Tanta,Premium,40.0,41.58,No,5
+1030,04/21/2022,tanta,Basic,55.0,29.71,True,24
+1080,2022-10-29,MANSOURA,Premium,56.0,44.42,1,42
+1132,2023-05-15,ALEXANDRIA,Basic,39.0,7.63,True,18
+1040,2022-05-29,MANSOURA,Premium,42.0,54.33,No,25
+1214,03/22/2024,ASWAN,Basic,26.0,50.45,Yes,32
+1055,25-Jul-2022, Giza,Premium,42.0,33.3,Yes,18
+1044,2022-06-13,cairo,Basic,59.0,31.27,0,35
+1175,26-Oct-2023,Alexandria,Basic,46.0,13.6,Yes,12
+1049,2022-07-02,Alex,Standard,52.0,41.29,Yes,14
+1187,10-Dec-2023,giza ,Basic,,39.76,Yes,25
+1060,2022-08-13,Alexandria,Standard,23.0,57.17,True,38
+1144,2023-06-30, CAIRO ,Standard,25.0,38.34,True,9
+1054,07/22/2022,tanta,Basic,32.0,30.95,True,3
+1021,2022-03-18,Cairo ,Basic,45.0,37.82,True,34
+1125,2023-04-18,Tanta,Standard,27.0,20.41,1,10
+1239,26-Jun-2024,Aswan,Standard,55.0,5.0,1,23
+1235,10-Jun-2024,ALEXANDRIA,Basic,42.0,35.35,Yes,23
+1162,09/06/2023,MANSOURA,Premium,21.0,22.82,False,42
+1077,2022-10-17,Aswan,Basic,60.0,40.78,0,13
+1204,2024-02-13,Giza,Basic,42.0,13.56,True,19
+1108,2023-02-12,Tanta,Basic,48.0,24.02,True,41
+1094,12/21/2022,cairo,Premium,63.0,29.78,Yes,21
+1013,2022-02-15,tanta,Standard,40.0,27.47,Yes,12
+1017,2022-03-02, CAIRO ,Premium,22.0,40.38,1,11
+1048,2022-06-29,Aswan,Basic,41.0,41.95,True,15
+1179,10-Nov-2023,Cairo ,Basic,52.0,55.18,1,36
+1120,2023-03-30,Alex,Standard,57.0,34.84,False,35
+1022,03/22/2022,Tanta,Premium,50.0,17.92,Yes,40
+1147,11-Jul-2023,Aswan,Standard,29.0,44.68,True,3
+1200,2024-01-29,alexandria,Standard,,26.05,1,39
+1131,11-May-2023,Tanta,Standard,41.0,48.54,1,15
+1194,01/06/2024,Cairo ,Premium,60.0,35.14,0,13
+1228,2024-05-15,mansoura,Premium,,,True,42
+1074,10/06/2022,Cairo,Basic,32.0,34.02,1,24
+1031,25-Apr-2022,ASWAN,Basic,34.0,35.39,Yes,14
+1178,11/06/2023,ASWAN,Standard,35.0,19.64,Yes,27
+1034,05/06/2022,aswan ,Standard,38.0,40.65,Yes,31
+1199,25-Jan-2024,Cairo,Standard,36.0,33.19,No,5
+1205,2024-02-17,Aswan,Basic,42.0,33.53,Yes,36
+1156,2023-08-14,MANSOURA,Standard,41.0,56.57,True,31
+1221,2024-04-18,Aswan,Standard,46.0,,1,29
+1124,2023-04-14,Tanta,Basic,44.0,32.47,Yes,36
+1215,26-Mar-2024, CAIRO ,Basic,18.0,,0,40
+1164,2023-09-14,Alexandria,Basic,29.0,56.42,1,46
+1101,2023-01-17, Giza,Basic,54.0,32.05,1,36
+1150,07/22/2023,Alexandria,Premium,20.0,47.02,True,19
+1191,26-Dec-2023,Cairo ,Premium,35.0,34.04,1,18
+1089,2022-12-02,Tanta,Standard,49.0,33.0,1,24
+1227,11-May-2024,Giza,Standard,24.0,37.93,0,40
+1062,08/21/2022,mansoura,Basic,21.0,55.01,0,40
+1036,2022-05-14,Tanta,Basic,47.0,30.06,True,47
+1011,08-Feb-2022,mansoura,Standard,32.0,28.07,0,28
+1238,06/22/2024,MANSOURA,Standard,64.0,49.57,Yes,11
+1072,2022-09-28,alexandria,Standard,26.0,24.17,True,38
+1229,2024-05-19, CAIRO ,Basic,44.0,21.33,Yes,5
+1226,05/07/2024,ASWAN,Standard,,30.18,No,9
+1094,12/21/2022,cairo,Premium,63.0,29.78,Yes,21
+1160,2023-08-30,ASWAN,Standard,41.0,35.14,Yes,19
+1119,26-Mar-2023,mansoura,Standard,37.0,42.77,1,26
+1145,2023-07-03,mansoura,Basic,32.0,36.9,Yes,8
+1210,03/07/2024,Alex,Standard,,24.86,False,15
+1002,01/04/2022,mansoura,Standard,37.0,56.86,1,30
+1229,2024-05-19, CAIRO ,Basic,44.0,21.33,Yes,5
+1084,2022-11-13,Alexandria,Standard,35.0,45.03,False,8
+1237,2024-06-18,giza ,Standard,51.0,33.59,False,16
+1196,2024-01-14,Tanta,Basic,45.0,35.53,Yes,20
+1088,2022-11-28,Tanta,Standard,46.0,39.65,Yes,4
+1138,06/07/2023,giza ,Standard,53.0,21.32,True,36
+1005,2022-01-16,Alexandria,Standard,62.0,29.92,1,14
+1039,25-May-2022,Alexandria,Premium,63.0,6.05,False,2
+1202,02/06/2024,ALEXANDRIA,Basic,41.0,41.13,No,27
+1216,2024-03-30, CAIRO ,Basic,33.0,33.41,False,4
+1035,10-May-2022,cairo,Standard,42.0,28.6,1,1
+1193,2024-01-02,Cairo,Standard,38.0,45.73,Yes,30
+1190,12/22/2023,Giza,Premium,58.0,34.39,Yes,29
+1113,2023-03-03,Tanta,Standard,53.0,34.32,1,22
+1182,11/21/2023,ALEXANDRIA,Basic,33.0,38.06,1,39
+1184,2023-11-29,Giza,Basic,57.0,,Yes,34
+1153,2023-08-03,Mansoura,Standard,27.0,12.68,True,41
+1057,2022-08-02,mansoura,Premium,36.0,14.23,True,36
+1070,09/21/2022,giza ,Basic,33.0,14.7,No,36
+1192,2023-12-30,Aswan,Standard,41.0,56.57,True,23
+1045,2022-06-17,tanta,Standard,24.0,31.57,True,6
+1189,2023-12-18,tanta,Basic,50.0,19.37,False,44
+1020,2022-03-14,Alex,Standard,44.0,22.59,0,6
+1007,23-Jan-2022,tanta,Standard,46.0,44.75,Yes,30
+1056,2022-07-29,ALEXANDRIA,Premium,57.0,42.38,0,32
+1076,2022-10-13,Aswan,Basic,52.0,15.61,No,42
+1001,2022-01-01,Cairo ,Premium,25.0,37.99,No,19
+1173,2023-10-18,Aswan,Basic,55.0,42.64,1,45
+1136,2023-05-30,Alexandria,Basic,21.0,38.39,Yes,10
+1128,2023-04-30,Mansoura,Standard,64.0,30.79,1,36
+1177,2023-11-02,alexandria,Basic,52.0,28.33,False,1
+1069,2022-09-17,Mansoura,Basic,44.0,31.11,True,12
+1168,2023-09-29, Giza,Premium,47.0,42.68,True,10
+1137,2023-06-03,Cairo ,Premium,57.0,44.21,1,31
+1219,10-Apr-2024,MANSOURA,Standard,30.0,37.61,True,1
+1043,10-Jun-2022,MANSOURA,Basic,44.0,11.76,No,33
+1111,24-Feb-2023,cairo,Standard,,32.06,True,26
+1090,12/06/2022,aswan ,Basic,23.0,44.8,True,3
+1073,2022-10-02,ASWAN,Basic,52.0,30.89,Yes,8
+1024,2022-03-29, Giza,Basic,48.0,25.32,False,9
+1143,26-Jun-2023, Giza,Standard,61.0,32.75,1,16
+1186,12/07/2023,giza ,Premium,40.0,21.88,True,2
+1093,2022-12-17,giza ,Standard,41.0,28.74,False,5
+1104,2023-01-28,tanta,Standard,51.0,,1,8
+1152,2023-07-30,Cairo ,Basic,28.0,22.75,1,47
+1212,2024-03-15,tanta,Premium,47.0,39.14,0,27
+1068,2022-09-13,Tanta,Standard,31.0,49.55,1,16
+1026,04/06/2022,Tanta,Basic,48.0,43.57,1,20
+1197,2024-01-18,giza ,Basic,23.0,32.57,1,13
+1176,2023-10-30,Mansoura,Basic,,36.0,0,35
