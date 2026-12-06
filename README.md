@@ -1,34 +1,34 @@
 # Customer Data Analysis
-A data cleaning and exploratory data analysis (EDA) project using Python.
-## 📌 Overview
-This project focuses on cleaning and analyzing customer data to improve data quality and discover useful patterns through visualization.
-## 🛠️ Tools
-* Python
-* Pandas
-* NumPy
-* Matplotlib
-* Seaborn
-## 🧹 Data Cleaning
-The project includes:
-* Handling missing values
-* Removing duplicate rows
-* Cleaning and standardizing city names
-* Converting data types
-* Converting dates to datetime
-* Handling invalid values
-* Detecting and handling outliers using the IQR method
-## 📊 Exploratory Data Analysis
-The project includes visualizations for:
-* Age distribution
-* Customers by city
-* Customers by subscription plan
-* Active vs inactive customers
-* Average monthly spending by plan
-* Age vs monthly spending
-Boxplots are also used to compare numerical data before and after cleaning.
-## 📁 Files
-* `Project_1_Data_Analysis.ipynb` — Main notebook containing the cleaning and analysis.
-* `session03_egypt_customers.csv` — Original customer dataset.
-* `README.md` — Project documentation.
-## 🎯 Goal
-To practice a complete data cleaning and exploratory data analysis workflow using Python and its main data analysis libraries.
+
+A Python project for cleaning customer records and exploring customer demographics, subscription plans, and monthly spending.
+
+## Project Overview
+
+This notebook demonstrates an end-to-end data cleaning and exploratory data analysis (EDA) workflow. It prepares the dataset for analysis, checks data quality, and uses visualizations to explore customer patterns.
+
+## What’s Included
+
+- Missing-value and duplicate checks
+- Standardizing city names and text fields
+- Date and data-type conversion
+- Invalid-value checks and IQR-based outlier handling
+- Visual analysis of age, city, subscription plan, and activity status
+- Comparisons of monthly spending across plans and age groups
+- Before-and-after boxplots for numeric fields
+
+## Tools
+
+Python, Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook
+
+## Project Files
+
+- [Analysis notebook](Project_1_Data_Analysis_.ipynb)
+- [Customer dataset](session03_egypt_customers.csv)
+
+## Getting Started
+
+Open the notebook in Jupyter Notebook or Google Colab and run the cells in order. The notebook uses the CSV file included in this repository.
+
+## Learning Goals
+
+Practice a repeatable workflow for inspecting, cleaning, validating, and exploring tabular data.
