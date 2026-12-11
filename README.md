@@ -1,4 +1,4 @@
-# Customer Data Analysis
+# Customer Spending and Subscription Analysis
 
 A Python project for cleaning customer records and exploring customer demographics, subscription plans, and monthly spending.
 
